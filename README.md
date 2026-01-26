@@ -28,4 +28,4 @@ Observed increased uncertainty on real-world, stylistically diverse articles, hi
 
 # Tech Stack
 
-Python, BERT, Transformers, PyTorch, Scikit-learn
+Python, BERT, Transformers, PyTorch, Scikit-learn, Numpy
